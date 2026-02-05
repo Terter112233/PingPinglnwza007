@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee&display=swap");
+
+* {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+  text-align: center;
+  background-color: rgb(142, 168, 252);
+}
+
+#board {
+  background-color: rgb(97, 228, 228);
+  border-bottom: 20px solid rgb(68, 209, 24);
+}
+
+button {
+  width: 160px;
+  height: 45px;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+  background-color: lightgreen;
+  color: darkgreen;
+  border: none;
+  border-radius: 8px;
+}
+
+button:hover {
+  background-color: darkgreen;
+  color: lightgreen;
+}
